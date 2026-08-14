@@ -1,0 +1,21 @@
+# 绑定自定义域名（CNAME）操作说明
+# =============================================
+# 当你拥有自己的域名后，按以下三步操作即可绑定：
+
+# 1. 在域名服务商处配置 DNS（二选一）：
+#    - 子域名（如 tip.example.com）：添加 CNAME 记录
+#       主机记录: tip    记录值: fanhan3927.github.io
+#    - 根域名（如 example.com）：添加 4 条 A 记录
+#       记录值: 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153
+#
+# 2. 把下面这一行替换为你的域名（不要带 https://），并删除本文件的所有注释：
+#
+#    tip.example.com
+#
+#    然后重命名本文件为 CNAME（去掉 .example），提交并推送。
+#    git add CNAME && git commit -m "add custom domain" && git push
+#
+# 3. GitHub Pages 会自动检测 DNS 并签发 HTTPS 证书（约几分钟到几小时）。
+#    也可以手动设置：仓库 Settings → Pages → Custom domain 填入域名。
+#
+# 注意：DNS 生效前不要提交 CNAME 文件，否则页面会短暂无法访问。

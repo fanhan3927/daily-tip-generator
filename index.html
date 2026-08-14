@@ -5,6 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>天天提示生成器 · 今日好运</title>
 <meta name="description" content="每天一条今日好运提示：宜与忌、幸运数字、幸运颜色，长按保存分享你的今日好运。">
+<meta name="author" content="天天提示生成器">
+<link rel="canonical" href="https://fanhan3927.github.io/daily-tip-generator/">
+
+<!-- Open Graph / 社交分享 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="天天提示生成器">
+<meta property="og:title" content="天天提示生成器 · 今日好运">
+<meta property="og:description" content="每天一条今日好运提示：宜与忌、幸运数字、幸运颜色，长按保存分享你的今日好运。">
+<meta property="og:url" content="https://fanhan3927.github.io/daily-tip-generator/">
+<meta property="og:image" content="https://fanhan3927.github.io/daily-tip-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="天天提示生成器 · 今日好运">
+<meta name="twitter:description" content="每天一条今日好运提示：宜与忌、幸运数字、幸运颜色，长按保存分享你的今日好运。">
+<meta name="twitter:image" content="https://fanhan3927.github.io/daily-tip-generator/og-image.png">
+
+<!-- PWA -->
+<meta name="theme-color" content="#C8403A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="天天提示">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+<!-- 结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "天天提示生成器",
+  "alternateName": "Daily Tip Generator",
+  "url": "https://fanhan3927.github.io/daily-tip-generator/",
+  "description": "每天一条今日好运提示：宜与忌、幸运数字、幸运颜色、星座/生肖守护，长按保存分享你的今日好运。",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "zh-CN",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+  "featureList": ["每日随机提示", "幸运数字", "幸运颜色", "星座生肖", "截图分享"]
+}
+</script>
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23C8403A'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23FBF7EE' font-family='serif'%3E吉%3C/text%3E%3C/svg%3E">
 <style>
   :root {
@@ -620,6 +664,15 @@
   generate(false);
   setTimeout(openSheet, 550);
 })();
+</script>
+
+<!-- PWA Service Worker 注册（仅 HTTPS / localhost 生效） -->
+<script>
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
 </script>
 </body>
 </html>

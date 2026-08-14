@@ -1,0 +1,17 @@
+{
+  "name": "天天提示生成器",
+  "short_name": "天天提示",
+  "description": "每天一条今日好运提示：宜与忌、幸运数字、幸运颜色，长按保存分享你的今日好运。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4ECDB",
+  "theme_color": "#C8403A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
