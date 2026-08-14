@@ -1,0 +1,4 @@
+# 验证截图等本地测试产物
+_shots/
+_chrome-profile*/
+*.log
