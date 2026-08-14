@@ -31,11 +31,7 @@
 
 ## 绑定自定义域名（CNAME）
 
-暂无域名时跳过即可。以后获得域名后，按 `CNAME.example` 内的三步说明操作：
-
-1. 域名服务商处添加 DNS（子域名用 CNAME → `fanhan3927.github.io`；根域名用 4 条 A 记录 `185.199.108.153` 等）
-2. 将 `CNAME.example` 改为 `CNAME` 并写入你的域名，提交推送
-3. GitHub Pages 自动签发 HTTPS 证书
+暂无域名时跳过即可。以后获得域名后，按 [custom-domain.md](custom-domain.md) 的三步说明操作（配置 DNS → 添加 CNAME 文件推送 → 等待 HTTPS 生效）。
 
 ## 技术
 
